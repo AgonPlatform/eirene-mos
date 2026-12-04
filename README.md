@@ -1,15 +1,13 @@
-# agon-mos
+# Agon Platform MOS
 
-This is a port in progress from the proprietary Zilog ZDS-II toolchain
-to the open source Clang-based AgonAdev toolchain. We run on real
-hardware, but it's not ready for release.  It also runs on
-fab-agon-emulator.
+Agon Platform MOS is an eZ80 firmware for the Agon Light / Agon Light 2 / Console 8
+computers. It is descended from Quark MOS by Dean Belfield and Console8 MOS.
 
-Part of the official Agon Platform organisation firmware for all Agon computers.
+This firmware is intended for use on any Agon Light compatible computer,
+including the Agon Console8.
 
-This firmware is intended for use on any Agon Light compatible computer.  As well as the Agon Console8, it has been tested on the Olimex Agon Light 2.
-
-The Agon Platform firmware is a fork from the original [official Quark firmware](https://github.com/breakintoprogram/agon-mos) for the Agon Light.  It contains many extensions and bug fixes.  Software written to run on Quark firmware should be fully compatible with Agon Platform releases.
+MOS binaries can be flashed onto the Agon EZ80 using 
+[Agon Flash](https://github.com/AgonPlatform/agon-flash).
 
 ### What is the Agon
 
@@ -76,22 +74,6 @@ The MOS can also be flashed on your device using the [agon-flash Agon MOS firmwa
 In case of emergency, such as flashing an experimental build of MOS you have built that does not work, there is an [Agon recovery utility](https://github.com/AgonPlatform/agon-recovery) that can be used to revert the Agon back to a known working version of the MOS.
 
 It is recommended when using the agon-flash utility that you use a filename other than `MOS.bin` for your new experimental MOS version, and keep a known working version of the `MOS.bin` file in the root of your SD card.
-
-#### Programming the eZ80 directly
-
-To program the eZ80 directly using ZDS II you will need a Zilog Smart Cable to connect to the ZDI connector on the board.  These are available from online stockists such as Mouser or RS Components.  Please note however that development of the MOS for the Console8 has *not* been conducted using a Zilog USB Smart Cable.
-
-There are three compatible cables with the following part numbers:
-
-- `ZUSBSC00100ZACG`: USB Smart Cable (discontinued)
-- `ZUSBASC0200ZACG`: USB Smart Cable (in stock - this requires ZDS II version 5.3.5)
-- `ZENETSC0100ZACG`: Ethernet Smart Cable (in stock)
-
-Important! Make sure you get the exact model of cable; there are variants for the Zilog Encore CPU that have similar part numbers, but are not compatible with the Acclaim! eZ80 CPU.
-
-Any custom settings for Agon development is contained within the project files, so no further configuration will need to be done.
-
-Other options for programming the Agon are available, and the community will be happy to advise on these.
 
 ### Documentation
 
